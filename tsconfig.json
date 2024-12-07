@@ -1,6 +1,11 @@
 {
   "compilerOptions": {
+    "lib": ["ES6", "dom"],
+    "noImplicitAny": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
     "outDir": "public/scripts/",
+    "target": "ES6",
     "strict": true
   },
   "include": ["client/scripts/**/*.ts"]
