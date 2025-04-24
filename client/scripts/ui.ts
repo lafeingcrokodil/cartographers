@@ -1,8 +1,3 @@
-interface Edict {
-    label: string;
-    name: string;
-}
-
 interface UIElements {
     edicts: HTMLElement;
 }
@@ -34,28 +29,3 @@ class UI {
         return elem;
     }
 }
-
-function getEdicts() : Edict[] {
-    // TODO: Fetch edicts from back end.
-    return [
-        {
-            label: "A",
-            name: "Sentinel Wood"
-        },
-        {
-            label: "B",
-            name: "Greenbough"
-        },
-        {
-            label: "C",
-            name: "Treetower"
-        },
-        {
-            label: "D",
-            name: "Stoneside Forest"
-        }
-    ];
-}
-
-const ui = new UI();
-ui.display();

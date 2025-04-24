@@ -4,7 +4,7 @@
     "noImplicitAny": true,
     "noImplicitReturns": true,
     "noUnusedLocals": true,
-    "outDir": "public/scripts/",
+    "outFile": "public/scripts/cartographers.js",
     "target": "ES6",
     "strict": true
   },
